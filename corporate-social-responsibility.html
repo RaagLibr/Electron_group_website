@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Social Responsibility - Electron Group</title>
+    <meta name="description" content="Electron Group - Leading manufacturers and exporters of Speciality Binders, Printing Inks and Eco-friendly, Bio-degradable Speciality Chemicals since 1976.">
+    <link rel="shortcut icon" href="images/icon.jpg" type="image/x-icon">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=1797272262835">
+</head>
+<body>
+
+<header>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <a class="contact" href="tel:+919920077766"><span class="symbol">▣</span> +91 99200 77766</a>
+    <a class="contact" href="mailto:info@electrongroup.com"><span class="symbol">✉</span> info@electrongroup.com</a>
+  </div>
+
+  <!-- Navbar Floating Directly On Top Of Carousel -->
+  <div class="header-nav-wrap">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Electron home">
+        <img src="images/logo.png" alt="ELECTRON" width="197" height="46">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation"
+              aria-expanded="false" id="menuToggle">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <!-- Home -->
+        <div class="nav-item">
+          <div class="nav-item-header">
+            <a href="index.html" class="nav-link ">Home</a>
+          </div>
+        </div>
+
+        <!-- About Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="about.html" class="nav-link active">About</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle About submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <!-- Expertise with Nested Flyout Submenu -->
+            <div class="dropdown-submenu-item has-nested">
+              <a href="expertise.html" class="dropdown-submenu-toggle" role="button" aria-haspopup="true" aria-expanded="false">
+                <span>Our Expertise</span>
+                <i class="fa fa-chevron-right submenu-arrow"></i>
+              </a>
+              <div class="nested-dropdown-menu">
+                <a href="product-safety.html">Product Safety</a>
+                <a href="technical-service.html">Technical Service</a>
+                <a href="effects-advise.html">Effects Advise</a>
+                <a href="customer-service.html">Customer Service</a>
+                <a href="environmental-impact.html">Environmental Impact</a>
+              </div>
+            </div>
+
+            <a href="corporate-social-responsibility.html">Corporate Social Responsibility</a>
+            <a href="charitable-trust.html">Electron Charitable Trust</a>
+            <a href="innovation.html">Innovation</a>
+            <a href="locations.html">Locations</a>
+            <a href="management-board.html">Management Board</a>
+            <a href="mission-vision.html">Mission &amp; Vision</a>
+            <a href="our-history.html">Our History</a>
+            <a href="our-team.html">Our Team</a>
+          </div>
+        </div>
+
+        <!-- Products & Solutions Dropdown (Exact match to screenshot) -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="divisions.html" class="nav-link ">Products &amp; Solutions</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle Products &amp; Solutions submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="product-finder.html">Product Finder</a>
+
+            <!-- Nested Flyout for Textile Chemicals -->
+            <div class="dropdown-submenu-item has-nested">
+              <a href="textile-chemicals.html" class="dropdown-submenu-toggle" role="button" aria-haspopup="true" aria-expanded="false">
+                <span>Textile Chemicals</span>
+                <i class="fa fa-chevron-right submenu-arrow"></i>
+              </a>
+              <div class="nested-dropdown-menu">
+                <a href="technical-textiles.html">Technical Textiles</a>
+                <a href="home-textiles.html">Home Textiles</a>
+                <a href="textile-printing.html">Textile Printing</a>
+                <a href="textile-finishing.html">Textile Finishing</a>
+                <a href="textile-processing.html">Textile Processing</a>
+              </div>
+            </div>
+
+            <a href="digital-printing.html">Digital Printing (DTG)</a>
+            <a href="artist-colours.html">Artist Colours and Supplies</a>
+            <a href="construction-chemicals.html">Construction Chemicals</a>
+            <a href="cosmetics-hygienics.html">Cosmetics and hygeinics</a>
+            <a href="denim-garment-treatments.html">Denim and Garment Treatments</a>
+            <a href="fabric-processing.html">Fabric Processing</a>
+            <a href="household-care.html">Household Care</a>
+            <a href="laundry-chemicals.html">Laundry Chemicals</a>
+            <a href="garments.html">Garments</a>
+            <a href="paints-plaster.html">Paints and Plaster</a>
+            <a href="paper-packaging.html">Paper and Packaging</a>
+            <a href="crop-care.html">Crop Care</a>
+            <a href="other-activities.html">Other Activities</a>
+          </div>
+        </div>
+
+        <!-- Career -->
+        <div class="nav-item">
+          <div class="nav-item-header">
+            <a href="career.html" class="nav-link ">Career</a>
+          </div>
+        </div>
+
+        <!-- Sustainability Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="sustainability.html" class="nav-link ">Sustainability</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle Sustainability submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="sustainability.html">Sustainability Overview&rarr;</a>
+            <a href="policy-guidelines.html">Policy Guidelines</a>
+            <a href="goals.html">Goals</a>
+            <a href="social-responsibility.html">Social Responsibility</a>
+            <a href="compliance.html">Compliance</a>
+            <a href="sustainability-report.html">Sustainability Report</a>
+          </div>
+        </div>
+
+        <!-- News & Media Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="news-media.html" class="nav-link ">News &amp; Media</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle News &amp; Media submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="news-media.html" class="dropdown-overview-link">All News &amp; Media <span>&rarr;</span></a>
+            <a href="news.html">News</a>
+            <a href="media-center.html">Media Center</a>
+            <a href="research.html">Research</a>
+            <a href="tutorials.html">Tutorials</a>
+            <a href="videos.html">Videos</a>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="nav-item">
+          <div class="nav-item-header">
+            <a href="contact.html" class="nav-link ">Contact</a>
+          </div>
+        </div>
+
+        <!-- Shop Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="shop.html" class="nav-link ">Shop</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle Shop submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="shop.html" class="dropdown-overview-link">Shop Catalog <span>&rarr;</span></a>
+            <a href="shop.html">Product Catalog</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="my-account.html">My account</a>
+          </div>
+        </div>
+
+        <!-- Quick Contact Info Pushed Below Menu Items -->
+        <div class="mobile-nav-footer">
+          <a href="tel:+919920077766" class="mobile-nav-action">
+            <i class="fa-solid fa-phone"></i> +91 99200 77766
+          </a>
+          <a href="mailto:info@electrongroup.com" class="mobile-nav-action">
+            <i class="fa-solid fa-envelope"></i> info@electrongroup.com
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop" onclick="closeMenu()"></div>
+</header>
+
+<!-- Page Title Banner -->
+<div class="page-title-banner">
+    <div class="container">
+        <h1>Corporate Social Responsibility</h1>
+        <div class="breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="about.html">About</a>
+            <span>/</span>
+            <a href="corporate-social-responsibility.html" class="active">Corporate Social Responsibility</a>
+        </div>
+    </div>
+</div>
+
+<!-- Main Page Content Section -->
+<section class="page-content-section">
+    <div class="container">
+        <div class="page-layout-grid">
+            <!-- Main Content Area -->
+            <article class="main-article">
+                <!-- Subpage Quick Navigation -->
+                <div class="subpage-quick-nav">
+                    <a href="about.html" class="subpage-nav-btn"><i class="fa fa-info-circle"></i> About Overview</a>
+                    <a href="expertise.html" class="subpage-nav-btn"><i class="fa fa-flask"></i> Our Expertise</a>
+                    <a href="corporate-social-responsibility.html" class="subpage-nav-btn active"><i class="fa fa-hands-helping"></i> CSR &amp; Responsibility</a>
+                    <a href="charitable-trust.html" class="subpage-nav-btn"><i class="fa fa-heart"></i> Charitable Trust</a>
+                    <a href="sustainability.html" class="subpage-nav-btn"><i class="fa fa-leaf"></i> Sustainability</a>
+                </div>
+
+                <div class="article-hero-img">
+                    <img src="images/cloned/corporate-social-responsibility_.jpg" onerror="this.onerror=null; this.src='https://electrongroup.com/wp-content/uploads/2024/01/corporate-social-responsibility_.jpg';" alt="Corporate Social Responsibility - Electron Group">
+                </div>
+
+                <div class="article-body">
+                    <h2>At Electron Group, It's All About People</h2>
+                    <p style="font-size: 16px; color: #334155; line-height: 1.7; font-weight: 500;">
+                        Our commitment to social responsibility isn't confined to our factory walls or our amazing team members. We've been proudly backed by a foundation since the 1970s (1977), reflecting our deep-rooted social aspirations and people-centric culture.
+                    </p>
+
+                    <p>
+                        At <strong>ELECTRON</strong>, our vibe is all about people – because, let's face it, they're at the heart of everything we do. From our shop-floor operators and laboratory researchers to our global business partners and neighboring communities, we believe true corporate excellence is measured by how positively we impact the lives of people around us.
+                    </p>
+
+                    <!-- Code of Conduct Playbook Callout -->
+                    <div style="background: linear-gradient(135deg, #080d63 0%, #030730 100%); color: #ffffff; padding: 28px 30px; border-radius: 8px; margin: 28px 0 32px 0; box-shadow: 0 8px 24px rgba(8, 13, 99, 0.15); border-left: 4px solid #38bdf8;">
+                        <div style="display: flex; align-items: flex-start; gap: 18px;">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: rgba(56, 189, 248, 0.2); display: flex; align-items: center; justify-content: center; font-size: 22px; color: #38bdf8; flex-shrink: 0;">
+                                <i class="fa fa-book-open"></i>
+                            </div>
+                            <div>
+                                <h3 style="color: #ffffff; font-size: 20px; font-weight: 700; margin-bottom: 8px;">Our Code of Conduct: The Playbook</h3>
+                                <p style="color: #e2e8f0; font-size: 14.5px; line-height: 1.65; margin: 0;">
+                                    Our Code of Conduct is like our playbook. It lays down the rules and expectations for everyone – our fantastic employees and our valued business partners. We're all about doing things responsibly, following the law, and keeping it real in our day-to-day activities.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3 Pillars of Responsibility -->
+                    <h3>Core Pillars of Our Social Responsibility</h3>
+                    <p>Our corporate framework is structured across three fundamental pillars that guide every decision from procurement and chemical formulation to logistics and community engagement:</p>
+
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 24px 0 32px 0;">
+                        <!-- Pillar 1 -->
+                        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-top: 3px solid #080d63; border-radius: 6px; padding: 22px 18px;">
+                            <div style="width: 42px; height: 42px; border-radius: 8px; background: rgba(8, 13, 99, 0.08); color: #080d63; display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 14px;">
+                                <i class="fa fa-users"></i>
+                            </div>
+                            <h4 style="font-size: 16px; color: #080d63; font-weight: 700; margin-bottom: 8px;">People First</h4>
+                            <p style="font-size: 13.5px; color: #555; line-height: 1.6; margin: 0;">
+                                Providing safe, progressive, and inclusive workplaces across Mumbai HQ and Gujarat plants with continuous health monitoring and role-specific training.
+                            </p>
+                        </div>
+
+                        <!-- Pillar 2 -->
+                        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-top: 3px solid #0066ff; border-radius: 6px; padding: 22px 18px;">
+                            <div style="width: 42px; height: 42px; border-radius: 8px; background: rgba(0, 102, 255, 0.08); color: #0066ff; display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 14px;">
+                                <i class="fa fa-hands-helping"></i>
+                            </div>
+                            <h4 style="font-size: 16px; color: #080d63; font-weight: 700; margin-bottom: 8px;">Community Action</h4>
+                            <p style="font-size: 13.5px; color: #555; line-height: 1.6; margin: 0;">
+                                Active philanthropy via the Electron Charitable Trust supporting educational scholarships, public health camps, and neighborhood welfare.
+                            </p>
+                        </div>
+
+                        <!-- Pillar 3 -->
+                        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-top: 3px solid #059669; border-radius: 6px; padding: 22px 18px;">
+                            <div style="width: 42px; height: 42px; border-radius: 8px; background: rgba(5, 150, 105, 0.08); color: #059669; display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 14px;">
+                                <i class="fa fa-leaf"></i>
+                            </div>
+                            <h4 style="font-size: 16px; color: #080d63; font-weight: 700; margin-bottom: 8px;">Environmental Stewardship</h4>
+                            <p style="font-size: 13.5px; color: #555; line-height: 1.6; margin: 0;">
+                                Zero-VOC chemistry, steam-free discharge formulations, and active waste minimization that lower the chemical footprint across global supply chains.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Environmental Policy & Compliance -->
+                    <h3>Environmental Policy &amp; Operational Standards</h3>
+                    <p>At Electron Group, environmental responsibility is an imperative commitment rather than a discretionary choice. Our environmental policy extends beyond statutory compliance for chemical manufacturing, storage, and transport:</p>
+
+                    <ul style="margin: 16px 0 24px 20px; line-height: 1.8;">
+                        <li><strong>Community Responsibility:</strong> Consistently reducing the environmental footprint of our manufacturing facilities and product lines well beyond baseline regulatory requirements.</li>
+                        <li><strong>Resource Conservation &amp; Emission Control:</strong> Prioritizing water conservation, energy optimization, and zero discharge across all chemical synthesis and dispersion processes.</li>
+                        <li><strong>Complete Transparency:</strong> Openly communicating environmental safety data, Technical Data Sheets (TDS), and Material Safety Data Sheets (MSDS/SDS) to customers and partners worldwide.</li>
+                        <li><strong>Strict Legal Compliance:</strong> Zero-compromise adherence to local and international statutory laws governing toxicological safety, chemical warehousing, and safe cargo transport.</li>
+                        <li><strong>Company-Wide Training:</strong> Continuous, role-specific safety and ecological training conducted for all employees across production, quality control, and laboratory operations.</li>
+                    </ul>
+
+                    <!-- Electron Charitable Trust Section -->
+                    <div style="background-color: #f1f5f9; border-left: 4px solid #080d63; padding: 22px 24px; border-radius: 0 6px 6px 0; margin-top: 28px;">
+                        <h4 style="color: #080d63; font-size: 17.5px; margin-bottom: 8px;">
+                            <i class="fa fa-heart" style="color: #e11d48; margin-right: 8px;"></i> The Electron Charitable Trust (Founded 1977)
+                        </h4>
+                        <p style="margin: 0 0 10px 0; font-size: 14.5px; color: #475569; line-height: 1.65;">
+                            Established in 1977, the Electron Charitable Trust reflects the founding vision of <strong>Mr. Anil S. Patel</strong>. For almost half a century, the trust has supported:
+                        </p>
+                        <ul style="margin: 0 0 0 20px; font-size: 14px; color: #334155; line-height: 1.7;">
+                            <li>Merit-based educational scholarships for underprivileged science and chemical engineering students.</li>
+                            <li>Community healthcare check-ups, diagnostic camps, and emergency medical assistance.</li>
+                            <li>Local infrastructure enrichment and vocational development around our Gujarat and Maharashtra plants.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Policy Documents & Compliance Resources -->
+                    <div style="margin-top: 36px; padding: 24px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px;">
+                        <h4 style="color: #080d63; font-size: 17px; margin-bottom: 14px; font-weight: 700;">
+                            <i class="fa fa-file-pdf" style="color: #dc2626; margin-right: 8px;"></i> Policy Documents &amp; Compliance Resources
+                        </h4>
+                        <p style="font-size: 14px; color: #64748b; margin-bottom: 18px;">
+                            Download official policy documentation and guidelines regarding our ethical business standards and environmental safety protocols.
+                        </p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+                            <a href="contact.html?inquiry=Code+of+Conduct" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; padding: 10px 18px; border: 1px solid #080d63; color: #080d63; text-decoration: none; border-radius: 4px; font-weight: 500;">
+                                <i class="fa fa-download" style="color: #080d63;"></i> Request Code of Conduct (PDF)
+                            </a>
+                            <a href="contact.html?inquiry=Environmental+Policy" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; padding: 10px 18px; background: #080d63; color: #ffffff; text-decoration: none; border-radius: 4px; font-weight: 500;">
+                                <i class="fa fa-envelope"></i> Inquire Regarding Sustainability &amp; TDS
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Sidebar -->
+            <aside class="sidebar-wrapper">
+                
+<div class="sidebar-section">
+    <div class="sidebar-widget">
+        <h3 class="sidebar-widget-title">Quick Inquiry</h3>
+
+        
+
+        <form action="/corporate-social-responsibility.html" method="POST" class="sidebar-contact-form">
+            <input type="hidden" name="action" value="contact_submit">
+            
+            <div class="form-group-row">
+                <div class="form-group">
+                    <label for="side_first_name">First Name <span class="req">*</span></label>
+                    <input type="text" id="side_first_name" name="first_name" class="form-control" required placeholder="First Name">
+                </div>
+                <div class="form-group">
+                    <label for="side_last_name">Last Name</label>
+                    <input type="text" id="side_last_name" name="last_name" class="form-control" placeholder="Last Name">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="side_email">Email <span class="req">*</span></label>
+                <input type="email" id="side_email" name="email" class="form-control" required placeholder="name@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="side_phone">Mobile Number</label>
+                <input type="tel" id="side_phone" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX">
+            </div>
+
+            <div class="form-group">
+                <label for="side_whatsapp">WhatsApp Number</label>
+                <input type="tel" id="side_whatsapp" name="whatsapp" class="form-control" placeholder="+91 XXXXX XXXXX">
+            </div>
+
+            <div class="form-group">
+                <label for="side_country">Country</label>
+                <input type="text" id="side_country" name="country" class="form-control" placeholder="Your Country">
+            </div>
+
+            <div class="form-group">
+                <label for="side_comment">Requirement / Comment</label>
+                <textarea id="side_comment" name="comment" class="form-control" rows="4" placeholder="How can our chemistry help you?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+        </form>
+    </div>
+
+    <!-- Direct Contact Box -->
+    <div class="sidebar-widget contact-box-widget">
+        <h3 class="sidebar-widget-title">Get In Touch</h3>
+        <p class="sidebar-desc">Need immediate technical assistance or product guidance?</p>
+        <ul class="sidebar-contact-list">
+            <li><i class="fa fa-phone"></i> <strong>Call:</strong> +91 99200 77766</li>
+            <li><i class="fa fa-envelope"></i> <strong>Email:</strong> info@electrongroup.com</li>
+            <li><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> +91 90760 31101</li>
+            <li><i class="fa fa-clock"></i> <strong>Hours:</strong> Mon - Sat: 9:30 AM - 6:30 PM</li>
+        </ul>
+    </div>
+</div>
+
+            </aside>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer_section">
+    <!-- Footer Social Bar -->
+    <div class="footer-social-area">
+        <div class="container">
+            <ul class="footer-social-icons">
+                <li><a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61552290184769" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/electron-mumbai-745946298/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href="https://www.youtube.com/@user-gf4se8zm7i" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer Widgets -->
+    <div class="container">
+        <div class="footer-widgets-grid">
+            <!-- Widget 1: Search & About -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Search Site</h4>
+                <form method="get" action="shop.html" class="search-widget-form">
+                    <input type="text" name="s" class="search_widget_input" placeholder="Search products, solutions..." required>
+                    <button type="submit" class="search_btn"><i class="fa fa-search"></i> Search</button>
+                </form>
+                <div class="widget-about">
+                    <p>Established in 1976, Electron Group is an industry leader in Speciality Binders, Printing Inks, and Sustainable Chemical Formulations for global clients.</p>
+                </div>
+            </div>
+
+            <!-- Widget 2: Quick Links -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fa fa-angle-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fa fa-angle-right"></i> About Us</a></li>
+                    <li><a href="divisions.html"><i class="fa fa-angle-right"></i> Products &amp; Solutions</a></li>
+                    <li><a href="sustainability.html"><i class="fa fa-angle-right"></i> Sustainability</a></li>
+                    <li><a href="career.html"><i class="fa fa-angle-right"></i> Careers</a></li>
+                    <li><a href="contact.html"><i class="fa fa-angle-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Widget 3: Key Divisions -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Key Divisions</h4>
+                <ul class="footer-links">
+                    <li><a href="product-finder.html"><i class="fa fa-angle-right"></i> Product Finder</a></li>
+                    <li><a href="textile-chemicals.html"><i class="fa fa-angle-right"></i> Textile Chemicals</a></li>
+                    <li><a href="technical-textiles.html"><i class="fa fa-angle-right"></i> Technical Textiles</a></li>
+                    <li><a href="digital-printing.html"><i class="fa fa-angle-right"></i> Digital Printing (DTG)</a></li>
+                    <li><a href="denim-garment-treatments.html"><i class="fa fa-angle-right"></i> Denim &amp; Garments</a></li>
+                    <li><a href="construction-chemicals.html"><i class="fa fa-angle-right"></i> Construction Chemicals</a></li>
+                </ul>
+            </div>
+
+            <!-- Widget 4: Contact Info -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Headquarters</h4>
+                <ul class="footer-contact-details">
+                    <li>
+                        <i class="fa fa-map-marker-alt"></i>
+                        <span>230, New Apollo Estate, Mogra Lane, Andheri (E), Mumbai - 400069, Maharashtra, India</span>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <span><a href="tel:+919920077766">+91 99200 77766</a></span>
+                    </li>
+                    <li>
+                        <i class="fa fa-envelope"></i>
+                        <span><a href="mailto:info@electrongroup.com">info@electrongroup.com</a></span>
+                    </li>
+                    <li>
+                        <i class="fa fa-globe"></i>
+                        <span>www.electrongroup.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-copyright">
+            <p>Copyright &copy; 2026 - <strong>Electron Colour Chem Pvt. Ltd.</strong>. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to top button -->
+<button class="back-to-top" id="backToTop" title="Go to top"><i class="fa fa-chevron-up"></i></button>
+
+<!-- Main JS -->
+<script src="js/main.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('form.sidebar-contact-form').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var firstNameInput = form.querySelector('input[name="first_name"]');
+            var emailInput = form.querySelector('input[name="email"]');
+            var firstName = firstNameInput ? firstNameInput.value.trim() : '';
+            var email = emailInput ? emailInput.value.trim() : '';
+            var existingAlert = form.parentNode.querySelector('.alert');
+            if (existingAlert) existingAlert.remove();
+
+            var alertBox = document.createElement('div');
+            if (!firstName || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alertBox.className = 'alert alert-danger';
+                alertBox.textContent = 'Please provide your name and a valid email address.';
+            } else {
+                alertBox.className = 'alert alert-success';
+                alertBox.textContent = 'Thank you, ' + firstName + '! Your inquiry has been noted. For immediate assistance, email info@electrongroup.com or call +91 99200 77766.';
+                form.reset();
+            }
+            form.parentNode.insertBefore(alertBox, form);
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+

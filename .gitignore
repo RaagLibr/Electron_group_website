@@ -1,0 +1,8 @@
+# Local nested reparse point / junction
+electron_website/
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+*.log
+node_modules/

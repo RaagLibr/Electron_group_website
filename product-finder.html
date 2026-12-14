@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Finder - Specialty Chemical Formulations - Electron Group</title>
+    <meta name="description" content="Electron Group - Leading manufacturers and exporters of Speciality Binders, Printing Inks and Eco-friendly, Bio-degradable Speciality Chemicals since 1976.">
+    <link rel="shortcut icon" href="images/icon.jpg" type="image/x-icon">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=1797272262945">
+</head>
+<body>
+
+<header>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <a class="contact" href="tel:+919920077766"><span class="symbol">▣</span> +91 99200 77766</a>
+    <a class="contact" href="mailto:info@electrongroup.com"><span class="symbol">✉</span> info@electrongroup.com</a>
+  </div>
+
+  <!-- Navbar Floating Directly On Top Of Carousel -->
+  <div class="header-nav-wrap">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Electron home">
+        <img src="images/logo.png" alt="ELECTRON" width="197" height="46">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation"
+              aria-expanded="false" id="menuToggle">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <!-- Home -->
+        <div class="nav-item">
+          <div class="nav-item-header">
+            <a href="index.html" class="nav-link ">Home</a>
+          </div>
+        </div>
+
+        <!-- About Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="about.html" class="nav-link ">About</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle About submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <!-- Expertise with Nested Flyout Submenu -->
+            <div class="dropdown-submenu-item has-nested">
+              <a href="expertise.html" class="dropdown-submenu-toggle" role="button" aria-haspopup="true" aria-expanded="false">
+                <span>Our Expertise</span>
+                <i class="fa fa-chevron-right submenu-arrow"></i>
+              </a>
+              <div class="nested-dropdown-menu">
+                <a href="product-safety.html">Product Safety</a>
+                <a href="technical-service.html">Technical Service</a>
+                <a href="effects-advise.html">Effects Advise</a>
+                <a href="customer-service.html">Customer Service</a>
+                <a href="environmental-impact.html">Environmental Impact</a>
+              </div>
+            </div>
+
+            <a href="corporate-social-responsibility.html">Corporate Social Responsibility</a>
+            <a href="charitable-trust.html">Electron Charitable Trust</a>
+            <a href="innovation.html">Innovation</a>
+            <a href="locations.html">Locations</a>
+            <a href="management-board.html">Management Board</a>
+            <a href="mission-vision.html">Mission &amp; Vision</a>
+            <a href="our-history.html">Our History</a>
+            <a href="our-team.html">Our Team</a>
+          </div>
+        </div>
+
+        <!-- Products & Solutions Dropdown (Exact match to screenshot) -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="divisions.html" class="nav-link active">Products &amp; Solutions</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle Products &amp; Solutions submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="product-finder.html">Product Finder</a>
+
+            <!-- Nested Flyout for Textile Chemicals -->
+            <div class="dropdown-submenu-item has-nested">
+              <a href="textile-chemicals.html" class="dropdown-submenu-toggle" role="button" aria-haspopup="true" aria-expanded="false">
+                <span>Textile Chemicals</span>
+                <i class="fa fa-chevron-right submenu-arrow"></i>
+              </a>
+              <div class="nested-dropdown-menu">
+                <a href="technical-textiles.html">Technical Textiles</a>
+                <a href="home-textiles.html">Home Textiles</a>
+                <a href="textile-printing.html">Textile Printing</a>
+                <a href="textile-finishing.html">Textile Finishing</a>
+                <a href="textile-processing.html">Textile Processing</a>
+              </div>
+            </div>
+
+            <a href="digital-printing.html">Digital Printing (DTG)</a>
+            <a href="artist-colours.html">Artist Colours and Supplies</a>
+            <a href="construction-chemicals.html">Construction Chemicals</a>
+            <a href="cosmetics-hygienics.html">Cosmetics and hygeinics</a>
+            <a href="denim-garment-treatments.html">Denim and Garment Treatments</a>
+            <a href="fabric-processing.html">Fabric Processing</a>
+            <a href="household-care.html">Household Care</a>
+            <a href="laundry-chemicals.html">Laundry Chemicals</a>
+            <a href="garments.html">Garments</a>
+            <a href="paints-plaster.html">Paints and Plaster</a>
+            <a href="paper-packaging.html">Paper and Packaging</a>
+            <a href="crop-care.html">Crop Care</a>
+            <a href="other-activities.html">Other Activities</a>
+          </div>
+        </div>
+
+        <!-- Career -->
+        <div class="nav-item">
+          <div class="nav-item-header">
+            <a href="career.html" class="nav-link ">Career</a>
+          </div>
+        </div>
+
+        <!-- Sustainability Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="sustainability.html" class="nav-link ">Sustainability</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle Sustainability submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="sustainability.html">Sustainability Overview&rarr;</a>
+            <a href="policy-guidelines.html">Policy Guidelines</a>
+            <a href="goals.html">Goals</a>
+            <a href="social-responsibility.html">Social Responsibility</a>
+            <a href="compliance.html">Compliance</a>
+            <a href="sustainability-report.html">Sustainability Report</a>
+          </div>
+        </div>
+
+        <!-- News & Media Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="news-media.html" class="nav-link ">News &amp; Media</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle News &amp; Media submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="news-media.html" class="dropdown-overview-link">All News &amp; Media <span>&rarr;</span></a>
+            <a href="news.html">News</a>
+            <a href="media-center.html">Media Center</a>
+            <a href="research.html">Research</a>
+            <a href="tutorials.html">Tutorials</a>
+            <a href="videos.html">Videos</a>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="nav-item">
+          <div class="nav-item-header">
+            <a href="contact.html" class="nav-link ">Contact</a>
+          </div>
+        </div>
+
+        <!-- Shop Dropdown -->
+        <div class="nav-item has-dropdown">
+          <div class="nav-item-header">
+            <a href="shop.html" class="nav-link ">Shop</a>
+            <button type="button" class="dropdown-toggle-btn" aria-label="Toggle Shop submenu" aria-expanded="false"></button>
+          </div>
+          <div class="dropdown-menu">
+            <a href="shop.html" class="dropdown-overview-link">Shop Catalog <span>&rarr;</span></a>
+            <a href="shop.html">Product Catalog</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="my-account.html">My account</a>
+          </div>
+        </div>
+
+        <!-- Quick Contact Info Pushed Below Menu Items -->
+        <div class="mobile-nav-footer">
+          <a href="tel:+919920077766" class="mobile-nav-action">
+            <i class="fa-solid fa-phone"></i> +91 99200 77766
+          </a>
+          <a href="mailto:info@electrongroup.com" class="mobile-nav-action">
+            <i class="fa-solid fa-envelope"></i> info@electrongroup.com
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop" onclick="closeMenu()"></div>
+</header>
+
+<!-- Page Title Banner -->
+<div class="page-title-banner">
+    <div class="container">
+        <h1>Product Finder</h1>
+        <div class="breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="divisions.html">Products &amp; Solutions</a>
+            <span>/</span>
+            <a href="product-finder.html" class="active">Product Finder</a>
+        </div>
+    </div>
+</div>
+
+<!-- Main Page Content Section -->
+<section class="page-content-section">
+    <div class="container">
+        <div class="page-layout-grid">
+            <!-- Main Content Area -->
+            <article class="main-article">
+                <!-- Subpage Quick Navigation -->
+                <div class="subpage-quick-nav">
+                    <a href="divisions.html" class="subpage-nav-btn"><i class="fa fa-th-large"></i> All Solutions</a>
+                    <a href="product-finder.html" class="subpage-nav-btn active"><i class="fa fa-search"></i> Product Finder</a>
+                    <a href="textile-chemicals.html" class="subpage-nav-btn"><i class="fa fa-shirt"></i> Textile Chemicals</a>
+                    <a href="technical-textiles.html" class="subpage-nav-btn"><i class="fa fa-layer-group"></i> Technical Textiles</a>
+                    <a href="digital-printing.html" class="subpage-nav-btn"><i class="fa fa-desktop"></i> Digital Printing (DTG)</a>
+                    <a href="denim-garment-treatments.html" class="subpage-nav-btn"><i class="fa fa-vest"></i> Denim Treatments</a>
+                    <a href="construction-chemicals.html" class="subpage-nav-btn"><i class="fa fa-building"></i> Construction</a>
+                    <a href="artist-colours.html" class="subpage-nav-btn"><i class="fa fa-paint-brush"></i> Artist Colours</a>
+                </div>
+
+                <div class="article-hero-img">
+                    <img src="images/cloned/Products-Solutions.jpg" onerror="this.onerror=null; this.src='https://electrongroup.com/wp-content/uploads/2024/01/Products-Solutions.jpg';" alt="Product Finder - Electron Group">
+                </div>
+
+                <div class="article-body">
+                    <h2>Formulation &amp; Chemical Solution Finder</h2>
+                    <p>Find the precise chemical formulation, binder, auxiliary, or coating solution engineered for your exact industrial substrate, application method, and international compliance requirement. Explore our high-performance product range below or filter instantly.</p>
+
+                    <!-- Interactive Finder Filter Controls -->
+                    <div class="finder-filter-card">
+                        <div class="finder-search-row">
+                            <div class="finder-search-input-wrap">
+                                <i class="fa fa-search"></i>
+                                <input type="text" id="finder-search" placeholder="Search by product name, grade, chemistry, or property..." oninput="filterProducts()">
+                            </div>
+                            <div class="finder-filter-dropdowns">
+                                <select id="finder-substrate" class="finder-select" onchange="filterProducts()">
+                                    <option value="">All Substrates</option>
+                                    <option value="Cotton">Cotton &amp; Knits</option>
+                                    <option value="Polyester">Polyester &amp; Blends</option>
+                                    <option value="Denim">Denim &amp; Heavy Twill</option>
+                                    <option value="Technical">Technical Fabrics &amp; Belts</option>
+                                    <option value="Concrete">Concrete &amp; Masonry</option>
+                                    <option value="Paper">Paper &amp; Packaging Board</option>
+                                    <option value="Art">Art &amp; Canvas</option>
+                                </select>
+
+                                <select id="finder-compliance" class="finder-select" onchange="filterProducts()">
+                                    <option value="">All Compliances</option>
+                                    <option value="GOTS">GOTS Approved</option>
+                                    <option value="ZDHC">ZDHC Gateway Level 3</option>
+                                    <option value="OEKO">OEKO-TEX Standard 100</option>
+                                    <option value="Zero-VOC">Zero VOC / Eco-Friendly</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Industry Category Pills -->
+                        <div class="finder-category-pills" id="finder-pills">
+                            <button type="button" class="finder-cat-btn active" onclick="setCategoryFilter('', this)">All Categories</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Textile Chemicals', this)">Textile Printing &amp; Chemicals</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Technical Textiles', this)">Technical Textiles</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Digital Printing', this)">Digital Printing (DTG)</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Denim Treatments', this)">Denim &amp; Garments</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Construction Chemicals', this)">Construction Chemicals</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Artist Colours', this)">Artist Colours</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Paints & Plaster', this)">Paints &amp; Plaster</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Paper & Packaging', this)">Paper &amp; Packaging</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Cosmetics & Hygienics', this)">Cosmetics &amp; Hygienics</button>
+                            <button type="button" class="finder-cat-btn" onclick="setCategoryFilter('Crop Care', this)">Crop Care</button>
+                        </div>
+                    </div>
+
+                    <!-- Status Bar -->
+                    <div class="finder-status-bar">
+                        <span id="finder-results-count">Showing all products</span>
+                        <button type="button" class="finder-reset-btn" onclick="resetFinderFilters()">Reset all filters</button>
+                    </div>
+
+                    <!-- Product Results List -->
+                    <div class="finder-results-grid" id="finder-results-container">
+                        <!-- Populated by JavaScript -->
+                    </div>
+
+                    <!-- Custom Technical Formulation Callout -->
+                    <div class="innovation-callout-box">
+                        <h3><i class="fa fa-flask"></i> Custom Formulation &amp; Toll Synthesis</h3>
+                        <p>Need a tailor-made binder, specialized rheology modifier, or custom polymerization recipe tailored to unique manufacturing parameters? Our Mumbai R&amp;D center formulates bespoke specialty chemical solutions.</p>
+                        <a href="contact.html?subject=Custom+Formulation+Request" class="btn-callout">
+                            <i class="fa fa-envelope"></i> Consult with our Chemical Engineers
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Sidebar -->
+            <aside class="sidebar-wrapper">
+                
+<div class="sidebar-section">
+    <div class="sidebar-widget">
+        <h3 class="sidebar-widget-title">Quick Inquiry</h3>
+
+        
+
+        <form action="/product-finder.html" method="POST" class="sidebar-contact-form">
+            <input type="hidden" name="action" value="contact_submit">
+            
+            <div class="form-group-row">
+                <div class="form-group">
+                    <label for="side_first_name">First Name <span class="req">*</span></label>
+                    <input type="text" id="side_first_name" name="first_name" class="form-control" required placeholder="First Name">
+                </div>
+                <div class="form-group">
+                    <label for="side_last_name">Last Name</label>
+                    <input type="text" id="side_last_name" name="last_name" class="form-control" placeholder="Last Name">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="side_email">Email <span class="req">*</span></label>
+                <input type="email" id="side_email" name="email" class="form-control" required placeholder="name@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="side_phone">Mobile Number</label>
+                <input type="tel" id="side_phone" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX">
+            </div>
+
+            <div class="form-group">
+                <label for="side_whatsapp">WhatsApp Number</label>
+                <input type="tel" id="side_whatsapp" name="whatsapp" class="form-control" placeholder="+91 XXXXX XXXXX">
+            </div>
+
+            <div class="form-group">
+                <label for="side_country">Country</label>
+                <input type="text" id="side_country" name="country" class="form-control" placeholder="Your Country">
+            </div>
+
+            <div class="form-group">
+                <label for="side_comment">Requirement / Comment</label>
+                <textarea id="side_comment" name="comment" class="form-control" rows="4" placeholder="How can our chemistry help you?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+        </form>
+    </div>
+
+    <!-- Direct Contact Box -->
+    <div class="sidebar-widget contact-box-widget">
+        <h3 class="sidebar-widget-title">Get In Touch</h3>
+        <p class="sidebar-desc">Need immediate technical assistance or product guidance?</p>
+        <ul class="sidebar-contact-list">
+            <li><i class="fa fa-phone"></i> <strong>Call:</strong> +91 99200 77766</li>
+            <li><i class="fa fa-envelope"></i> <strong>Email:</strong> info@electrongroup.com</li>
+            <li><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> +91 90760 31101</li>
+            <li><i class="fa fa-clock"></i> <strong>Hours:</strong> Mon - Sat: 9:30 AM - 6:30 PM</li>
+        </ul>
+    </div>
+</div>
+
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- Product Data & Client-Side Interactive Filtering Script -->
+<script>
+const productsData = [
+    {
+        name: "Laser® 4000 ECO",
+        category: "Textile Chemicals",
+        subtitle: "High-Performance Eco-Friendly Pigment Printing Binder",
+        substrate: "Cotton, Polyester, Rayon & Blended Fabrics",
+        chemistry: "Modified Polyacrylate Copolymer Emulsion",
+        highlights: "Outstanding dry & wet rub fastness, exceptionally soft handle comparable to reactive dyes, non-yellowing film at high curing temperatures.",
+        compliances: ["GOTS", "ZDHC", "OEKO", "Zero-VOC"],
+        link: "textile-chemicals.html#binders"
+    },
+    {
+        name: "Electron TZ",
+        category: "Textile Chemicals",
+        subtitle: "Premium Ultra-Soft Pigment Printing System Binder",
+        substrate: "Knitted Cotton, Woven Apparel & Home Textiles",
+        chemistry: "Specialized Self-Crosslinking Acrylic Polymer",
+        highlights: "Super-soft drape, high color yield, crisp contour definition, zero tacky residue on printing screens and stencils.",
+        compliances: ["GOTS", "ZDHC", "Zero-VOC"],
+        link: "textile-chemicals.html#binders"
+    },
+    {
+        name: "Laser® 5050 ECO",
+        category: "Textile Chemicals",
+        subtitle: "Universal Soft Pigment Printing Binder",
+        substrate: "Cotton, Hosiery, Synthetic Blends",
+        chemistry: "Self-Crosslinking Acrylic Emulsion",
+        highlights: "Economical formulation with superior washing resistance and fastness ratings across medium to deep shade pigment printing.",
+        compliances: ["ZDHC", "OEKO", "Zero-VOC"],
+        link: "textile-chemicals.html#binders"
+    },
+    {
+        name: "Laser® 4000 PT",
+        category: "Digital Printing",
+        subtitle: "Direct-to-Garment (DTG) Pre-treatment Primer Solution",
+        substrate: "Dark & Light Cotton Garments, T-Shirts, Knits",
+        chemistry: "Optimized Cationic Primer Polymer Formulation",
+        highlights: "Guarantees vivid white ink opacity, minimizes fiber fibrillations, prevents ink bleed, delivers brilliant color gamut with exceptional wash durability.",
+        compliances: ["OEKO", "ZDHC", "Zero-VOC"],
+        link: "digital-printing.html"
+    },
+    {
+        name: "Laser Denim Discharge System",
+        category: "Denim Treatments",
+        subtitle: "Revolutionary High-Stability Denim Discharge Paste",
+        substrate: "Indigo-Dyed Denim, Garments, Twill",
+        chemistry: "Engineered Reducing Complex with Extended Pot-Life",
+        highlights: "Pioneering industry formulation: 30+ days paste stability, operates without steaming requirements, provides safe eco-friendly alternative to permanganate.",
+        compliances: ["GOTS", "ZDHC", "Zero-VOC"],
+        link: "denim-garment-treatments.html"
+    },
+    {
+        name: "Winner White & Electron 3D",
+        category: "Textile Chemicals",
+        subtitle: "High Opacity Khadi & White Printing Ink Bases",
+        substrate: "Dark Cotton, Denim, Knits, Lycra",
+        chemistry: "Titanium Dioxide Dispersion with Elastomeric Polymer Base",
+        highlights: "Extreme opacity, ultra-stretchable without film cracking, matte finish, soft hand-feel on dark garments.",
+        compliances: ["GOTS", "OEKO", "Zero-VOC"],
+        link: "textile-chemicals.html#khadi"
+    },
+    {
+        name: "Laser 9009 & Plus 80 Series",
+        category: "Textile Chemicals",
+        subtitle: "Specialty Pearl & Metallic Printing Binders",
+        substrate: "Fashion Apparel, Sarees, Home Textiles",
+        chemistry: "High-Gloss Optical Clear Acrylic Dispersion",
+        highlights: "Exceptional metallic flake and mica particle suspension, lustrous reflective shine, high wash fastness without dulling sparkle.",
+        compliances: ["OEKO", "ZDHC", "Zero-VOC"],
+        link: "textile-chemicals.html#special-effects"
+    },
+    {
+        name: "Sizzler W & Sizzler SPL",
+        category: "Textile Chemicals",
+        subtitle: "3D Foam & Puff Printing Binders",
+        substrate: "Cotton T-Shirts, Sweatshirts, Streetwear",
+        chemistry: "Thermally Expandable Micro-Capsule Emulsion",
+        highlights: "Uniform three-dimensional puff height, soft velvety touch, excellent wash fastness without collapsing or crumbling.",
+        compliances: ["OEKO", "Zero-VOC"],
+        link: "textile-chemicals.html#special-effects"
+    },
+    {
+        name: "FoilFix 5555 & 4444",
+        category: "Textile Chemicals",
+        subtitle: "High Tack Foil Transfer Adhesive Binders",
+        substrate: "Cotton, Polyester, Lycra Blends",
+        chemistry: "Thermoplastic Hot-Melt Acrylic Emulsion",
+        highlights: "Crisp sharp edge definition for metallic foils, ultra-strong transfer adhesion, resistant to repeated mechanical washing.",
+        compliances: ["OEKO", "ZDHC", "Zero-VOC"],
+        link: "textile-chemicals.html#special-effects"
+    },
+    {
+        name: "Kerosol 3000 & Electron ST 60",
+        category: "Textile Chemicals",
+        subtitle: "Synthetic Acrylic Thickeners for Pigment Printing",
+        substrate: "All Textile Substrates & Print Systems",
+        chemistry: "Inverse Emulsion Polyacrylate Thickener",
+        highlights: "Rapid viscosity pickup, excellent electrolyte tolerance, clear sharp outline definition, easily washable with minimal residual stiffness.",
+        compliances: ["GOTS", "ZDHC", "OEKO", "Zero-VOC"],
+        link: "textile-chemicals.html#thickeners"
+    },
+    {
+        name: "Electron Blackout Coating BC-100",
+        category: "Technical Textiles",
+        subtitle: "3-Pass Acrylic Compound for Blackout Curtains",
+        substrate: "Woven Polyester, Technical Upholstery",
+        chemistry: "Foamed Acrylic Compound with Opacifying Mineral Matrix",
+        highlights: "Complete 100% light blockage, soft pliable drapery drape, thermal insulating properties, resistant to dry cleaning and thermal aging.",
+        compliances: ["OEKO", "Zero-VOC"],
+        link: "technical-textiles.html#blackout"
+    },
+    {
+        name: "Electron Conveyor Belt Coating CB-80",
+        category: "Technical Textiles",
+        subtitle: "High-Tack Polyvinyl Chloride & Silicone Rubber Coating",
+        substrate: "Polyester / Polyamide Industrial Belt Fabrics",
+        chemistry: "Reinforced Crosslinkable Polymer System",
+        highlights: "Exceptional friction coefficient, high tensile reinforcement, heat and chemical oil resistance for heavy industrial conveyors.",
+        compliances: ["Zero-VOC"],
+        link: "technical-textiles.html#conveyor"
+    },
+    {
+        name: "Electron Flame-Retardant FR-70",
+        category: "Technical Textiles",
+        subtitle: "Halogen-Free Protective Fabric Coating",
+        substrate: "Military Canvas, Tents, Protective Apparel",
+        chemistry: "Phosphorus-Nitrogen Synergistic Polymer Complex",
+        highlights: "Meets stringent BS 5867 / EN ISO 11612 standards, durable char-forming mechanism, zero toxic halogen emissions during combustion.",
+        compliances: ["OEKO", "Zero-VOC"],
+        link: "technical-textiles.html#military"
+    },
+    {
+        name: "Magic Student's Premium Poster Colours",
+        category: "Artist Colours",
+        subtitle: "Non-Toxic High Opacity Artist & Student Colours",
+        substrate: "Paper, Art Board, Canvas, Mixed Media",
+        chemistry: "Ultra-Fine Pigment Dispersion with Natural Gum Binders",
+        highlights: "Vibrant rich hues, velvet matte finish, smooth flow, certified non-toxic and compliant with EN 71-3 toy safety European regulations.",
+        compliances: ["Zero-VOC", "OEKO"],
+        link: "artist-colours.html"
+    },
+    {
+        name: "Electron Proof W (Liquid & Powder)",
+        category: "Construction Chemicals",
+        subtitle: "Integral Waterproofing Admixture for Concrete & Mortar",
+        substrate: "Concrete, Masonry, Foundations, Water Tanks",
+        chemistry: "Hydrophobic Polymer & Reactive Pore-Blocking Silicates",
+        highlights: "Drastically reduces water permeability, prevents efflorescence, improves concrete workability and compressive strength.",
+        compliances: ["Zero-VOC"],
+        link: "construction-chemicals.html"
+    },
+    {
+        name: "Electron Bond SBR Latex",
+        category: "Construction Chemicals",
+        subtitle: "Styrene-Butadiene Bonding Agent & Structural Repair Aid",
+        substrate: "Concrete Slabs, Screeds, Repair Mortars",
+        chemistry: "High-Solid Styrene Butadiene Copolymer Latex",
+        highlights: "Exceptional adhesion to old and new concrete, enhanced flexural strength, waterproof barrier against chloride attack.",
+        compliances: ["Zero-VOC"],
+        link: "construction-chemicals.html"
+    },
+    {
+        name: "Electron Hygeia-Shield TH-20",
+        category: "Cosmetics & Hygienics",
+        subtitle: "Skin-Safe Rheology Modifier & Disinfectant Base",
+        substrate: "Personal Care Formulations, Hand Rubs, Sanitizers",
+        chemistry: "Crosslinked Acrylic Rheology Polymer",
+        highlights: "Crystal-clear gel clarity with 70%+ alcohol formulations, smooth skin lubricity, benzene-free and gentle on delicate skin.",
+        compliances: ["OEKO", "Zero-VOC"],
+        link: "cosmetics-hygienics.html"
+    },
+    {
+        name: "Electron Bio-Safe In-Can Biocide",
+        category: "Paints & Plaster",
+        subtitle: "Broad-Spectrum Preservative for Architectural Paints",
+        substrate: "Emulsion Paints, Textured Plasters, Joint Compounds",
+        chemistry: "Synergistic Isothiazolinone Complex (BIT/MIT)",
+        highlights: "Prevents in-can bacterial spoilage, long-lasting head-space protection, formaldehyde-free, low-odor formulation.",
+        compliances: ["Zero-VOC"],
+        link: "paints-plaster.html"
+    },
+    {
+        name: "Electron Barrier-Pack WP",
+        category: "Paper & Packaging",
+        subtitle: "Eco-Friendly Water & Grease Barrier Coating",
+        substrate: "Kraft Paper, Folding Carton, Corrugated Board",
+        chemistry: "Aqueous Bio-Based Copolymer Barrier Dispersion",
+        highlights: "Fluorochemical (PFAS)-free, 100% repulpable and recyclable, high Cobb sizing barrier for sustainable food and ecommerce packaging.",
+        compliances: ["OEKO", "Zero-VOC"],
+        link: "paper-packaging.html"
+    },
+    {
+        name: "Electron Ag-Spread Sil-99",
+        category: "Crop Care",
+        subtitle: "Super-Spreading Organosilicone Agricultural Adjuvant",
+        substrate: "Agricultural Crops, Foliar Sprays, Orchards",
+        chemistry: "Polyether Modified Trisiloxane Surfactant",
+        highlights: "Drastic reduction in surface tension to below 21 mN/m, rapid stomatal infiltration, rainfastness within 20 minutes of spray.",
+        compliances: ["Zero-VOC"],
+        link: "crop-care.html"
+    }
+];
+
+let selectedCategory = "";
+
+function renderProducts(list) {
+    const container = document.getElementById('finder-results-container');
+    const countEl = document.getElementById('finder-results-count');
+    
+    if (!container) return;
+
+    countEl.textContent = `Showing ${list.length} formulation${list.length === 1 ? '' : 's'}`;
+
+    if (list.length === 0) {
+        container.innerHTML = `
+            <div style="background: #ffffff; border: 1px dashed #cbd5e1; border-radius: 6px; padding: 40px; text-align: center;">
+                <i class="fa fa-filter fa-3x" style="color: #94a3b8; margin-bottom: 15px;"></i>
+                <h3 style="color: #334155; margin-bottom: 8px;">No formulations match your search criteria</h3>
+                <p style="color: #64748b; font-size: 14px; margin-bottom: 18px;">Try clearing specific filters or searching for broader terms like "binder", "eco", "acrylic", or "cotton".</p>
+                <button type="button" class="btn btn-primary" onclick="resetFinderFilters()">Reset All Filters</button>
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = list.map(item => {
+        const complianceBadges = item.compliances.map(c => {
+            let cls = 'badge-primary';
+            if (c === 'GOTS') cls = 'badge-gots';
+            if (c === 'ZDHC') cls = 'badge-zdhc';
+            if (c === 'OEKO') cls = 'badge-oeko';
+            if (c === 'Zero-VOC') cls = 'badge-eco';
+            return `<span class="badge-tag ${cls}"><i class="fa fa-check-circle"></i> ${c}</span>`;
+        }).join(' ');
+
+        return `
+            <div class="finder-item-card">
+                <div class="finder-card-header">
+                    <div class="finder-card-title-wrap">
+                        <h3>${item.name}</h3>
+                        <div class="finder-card-subtitle">${item.subtitle} &bull; <strong style="color: #080d63;">${item.category}</strong></div>
+                    </div>
+                    <div class="finder-badges-row">
+                        ${complianceBadges}
+                    </div>
+                </div>
+
+                <p class="finder-card-desc">${item.highlights}</p>
+
+                <div class="finder-card-specs-table">
+                    <div class="finder-spec-item">
+                        <strong>Target Substrates:</strong>
+                        <span>${item.substrate}</span>
+                    </div>
+                    <div class="finder-spec-item">
+                        <strong>Polymer Chemistry Base:</strong>
+                        <span>${item.chemistry}</span>
+                    </div>
+                </div>
+
+                <div class="finder-card-actions">
+                    <a href="javascript:void(0)" onclick="selectForInquiry('${item.name.replace(/'/g, "\\'")}')" class="finder-inquire-btn">
+                        <i class="fa fa-file-pdf"></i> Request TDS &amp; Sample
+                    </a>
+                    <a href="${item.link}" class="finder-view-link">
+                        Explore Full Technical Details <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        `;
+    }).join('');
+}
+
+function filterProducts() {
+    const query = (document.getElementById('finder-search').value || '').trim().toLowerCase();
+    const substrate = document.getElementById('finder-substrate').value.toLowerCase();
+    const compliance = document.getElementById('finder-compliance').value;
+
+    const filtered = productsData.filter(item => {
+        // Category pill filter
+        if (selectedCategory && item.category !== selectedCategory) {
+            return false;
+        }
+
+        // Substrate filter
+        if (substrate && !item.substrate.toLowerCase().includes(substrate)) {
+            return false;
+        }
+
+        // Compliance filter
+        if (compliance && !item.compliances.some(c => c.includes(compliance))) {
+            return false;
+        }
+
+        // Query search
+        if (query) {
+            const haystack = `${item.name} ${item.category} ${item.subtitle} ${item.substrate} ${item.chemistry} ${item.highlights}`.toLowerCase();
+            if (!haystack.includes(query)) {
+                return false;
+            }
+        }
+
+        return true;
+    });
+
+    renderProducts(filtered);
+}
+
+function setCategoryFilter(category, buttonEl) {
+    selectedCategory = category;
+    
+    // Update active pill button
+    const buttons = document.querySelectorAll('#finder-pills .finder-cat-btn');
+    buttons.forEach(btn => btn.classList.remove('active'));
+    if (buttonEl) {
+        buttonEl.classList.add('active');
+    }
+
+    filterProducts();
+}
+
+function resetFinderFilters() {
+    document.getElementById('finder-search').value = '';
+    document.getElementById('finder-substrate').value = '';
+    document.getElementById('finder-compliance').value = '';
+    selectedCategory = '';
+
+    const buttons = document.querySelectorAll('#finder-pills .finder-cat-btn');
+    buttons.forEach((btn, idx) => {
+        if (idx === 0) btn.classList.add('active');
+        else btn.classList.remove('active');
+    });
+
+    filterProducts();
+}
+
+function selectForInquiry(productName) {
+    // Populate the sidebar inquiry form
+    const commentField = document.getElementById('side_comment');
+    if (commentField) {
+        commentField.value = `Technical Data Sheet (TDS) & Sample Evaluation Request for: ${productName}`;
+        commentField.focus();
+        
+        // Smoothly scroll to the sidebar form
+        const formEl = document.querySelector('.sidebar-section');
+        if (formEl) {
+            formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    } else {
+        // Fallback: redirect to contact page
+        window.location.href = `contact.html?product=${encodeURIComponent(productName)}`;
+    }
+}
+
+// Initial render on load
+document.addEventListener('DOMContentLoaded', () => {
+    // Check if query parameter exists
+    const urlParams = new URLSearchParams(window.location.search);
+    const cat = urlParams.get('category');
+    const q = urlParams.get('q');
+
+    if (q) {
+        document.getElementById('finder-search').value = q;
+    }
+
+    if (cat) {
+        selectedCategory = cat;
+        const buttons = document.querySelectorAll('#finder-pills .finder-cat-btn');
+        buttons.forEach(btn => {
+            if (btn.textContent.includes(cat)) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+    }
+
+    filterProducts();
+});
+</script>
+
+
+<!-- Footer Section -->
+<footer class="footer_section">
+    <!-- Footer Social Bar -->
+    <div class="footer-social-area">
+        <div class="container">
+            <ul class="footer-social-icons">
+                <li><a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61552290184769" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/electron-mumbai-745946298/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href="https://www.youtube.com/@user-gf4se8zm7i" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer Widgets -->
+    <div class="container">
+        <div class="footer-widgets-grid">
+            <!-- Widget 1: Search & About -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Search Site</h4>
+                <form method="get" action="shop.html" class="search-widget-form">
+                    <input type="text" name="s" class="search_widget_input" placeholder="Search products, solutions..." required>
+                    <button type="submit" class="search_btn"><i class="fa fa-search"></i> Search</button>
+                </form>
+                <div class="widget-about">
+                    <p>Established in 1976, Electron Group is an industry leader in Speciality Binders, Printing Inks, and Sustainable Chemical Formulations for global clients.</p>
+                </div>
+            </div>
+
+            <!-- Widget 2: Quick Links -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fa fa-angle-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fa fa-angle-right"></i> About Us</a></li>
+                    <li><a href="divisions.html"><i class="fa fa-angle-right"></i> Products &amp; Solutions</a></li>
+                    <li><a href="sustainability.html"><i class="fa fa-angle-right"></i> Sustainability</a></li>
+                    <li><a href="career.html"><i class="fa fa-angle-right"></i> Careers</a></li>
+                    <li><a href="contact.html"><i class="fa fa-angle-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Widget 3: Key Divisions -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Key Divisions</h4>
+                <ul class="footer-links">
+                    <li><a href="product-finder.html"><i class="fa fa-angle-right"></i> Product Finder</a></li>
+                    <li><a href="textile-chemicals.html"><i class="fa fa-angle-right"></i> Textile Chemicals</a></li>
+                    <li><a href="technical-textiles.html"><i class="fa fa-angle-right"></i> Technical Textiles</a></li>
+                    <li><a href="digital-printing.html"><i class="fa fa-angle-right"></i> Digital Printing (DTG)</a></li>
+                    <li><a href="denim-garment-treatments.html"><i class="fa fa-angle-right"></i> Denim &amp; Garments</a></li>
+                    <li><a href="construction-chemicals.html"><i class="fa fa-angle-right"></i> Construction Chemicals</a></li>
+                </ul>
+            </div>
+
+            <!-- Widget 4: Contact Info -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Headquarters</h4>
+                <ul class="footer-contact-details">
+                    <li>
+                        <i class="fa fa-map-marker-alt"></i>
+                        <span>230, New Apollo Estate, Mogra Lane, Andheri (E), Mumbai - 400069, Maharashtra, India</span>
+                    </li>
+                    <li>
+                        <i class="fa fa-phone"></i>
+                        <span><a href="tel:+919920077766">+91 99200 77766</a></span>
+                    </li>
+                    <li>
+                        <i class="fa fa-envelope"></i>
+                        <span><a href="mailto:info@electrongroup.com">info@electrongroup.com</a></span>
+                    </li>
+                    <li>
+                        <i class="fa fa-globe"></i>
+                        <span>www.electrongroup.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-copyright">
+            <p>Copyright &copy; 2026 - <strong>Electron Colour Chem Pvt. Ltd.</strong>. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to top button -->
+<button class="back-to-top" id="backToTop" title="Go to top"><i class="fa fa-chevron-up"></i></button>
+
+<!-- Main JS -->
+<script src="js/main.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('form.sidebar-contact-form').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var firstNameInput = form.querySelector('input[name="first_name"]');
+            var emailInput = form.querySelector('input[name="email"]');
+            var firstName = firstNameInput ? firstNameInput.value.trim() : '';
+            var email = emailInput ? emailInput.value.trim() : '';
+            var existingAlert = form.parentNode.querySelector('.alert');
+            if (existingAlert) existingAlert.remove();
+
+            var alertBox = document.createElement('div');
+            if (!firstName || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alertBox.className = 'alert alert-danger';
+                alertBox.textContent = 'Please provide your name and a valid email address.';
+            } else {
+                alertBox.className = 'alert alert-success';
+                alertBox.textContent = 'Thank you, ' + firstName + '! Your inquiry has been noted. For immediate assistance, email info@electrongroup.com or call +91 99200 77766.';
+                form.reset();
+            }
+            form.parentNode.insertBefore(alertBox, form);
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+

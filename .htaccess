@@ -1,0 +1,95 @@
+# ==============================================================================
+# Electron Group Website - Apache Rewrite Rules & Clean URLs
+# Compatible with standard LAMP / Apache 2.4 on Ubuntu / Debian GCP VM
+# ==============================================================================
+
+RewriteEngine On
+RewriteBase /
+
+# Force HTTPS (Optional - uncomment if SSL certificate is installed)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Prevent directory browsing
+Options -Indexes
+
+# Custom Error Pages
+ErrorDocument 404 /404.php
+
+# ------------------------------------------------------------------------------
+# Direct Static Assets (Images, CSS, JS, Fonts, PDF)
+# ------------------------------------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# ------------------------------------------------------------------------------
+# Custom Clean Route Aliases
+# ------------------------------------------------------------------------------
+# About subroutes
+RewriteRule ^about/?$ about.php [L]
+RewriteRule ^about/expertise/?$ expertise.php [L]
+RewriteRule ^about/responsibility/?$ corporate-social-responsibility.php [L]
+RewriteRule ^responsibility/?$ corporate-social-responsibility.php [L]
+RewriteRule ^csr/?$ corporate-social-responsibility.php [L]
+RewriteRule ^about/trust/?$ charitable-trust.php [L]
+RewriteRule ^about/innovation/?$ innovation.php [L]
+RewriteRule ^about/locations/?$ locations.php [L]
+RewriteRule ^about/management/?$ management-board.php [L]
+RewriteRule ^about/mission-vision/?$ mission-vision.php [L]
+RewriteRule ^about/history/?$ our-history.php [L]
+RewriteRule ^about/team/?$ our-team.php [L]
+
+# Products & Solutions subroutes
+RewriteRule ^products/?$ divisions.php [L]
+RewriteRule ^products-solutions/?$ divisions.php [L]
+RewriteRule ^divisions/?$ divisions.php [L]
+RewriteRule ^product-finder/?$ product-finder.php [L]
+RewriteRule ^divisions/product-finder/?$ product-finder.php [L]
+RewriteRule ^divisions/textile-chemicals/?$ textile-chemicals.php [L]
+RewriteRule ^divisions/technical-textiles/?$ technical-textiles.php [L]
+RewriteRule ^divisions/home-textiles/?$ home-textiles.php [L]
+RewriteRule ^divisions/textile-printing/?$ textile-printing.php [L]
+RewriteRule ^divisions/textile-finishing/?$ textile-finishing.php [L]
+RewriteRule ^divisions/textile-processing/?$ textile-processing.php [L]
+RewriteRule ^divisions/digital-printing/?$ digital-printing.php [L]
+RewriteRule ^divisions/artist-colours/?$ artist-colours.php [L]
+RewriteRule ^divisions/construction-chemicals/?$ construction-chemicals.php [L]
+RewriteRule ^divisions/cosmetics-hygienics/?$ cosmetics-hygienics.php [L]
+RewriteRule ^divisions/cosmetics-and-hygeinics/?$ cosmetics-hygienics.php [L]
+RewriteRule ^divisions/denim-treatments/?$ denim-garment-treatments.php [L]
+RewriteRule ^divisions/denim-garments/?$ denim-garment-treatments.php [L]
+RewriteRule ^divisions/fabric-processing/?$ fabric-processing.php [L]
+RewriteRule ^divisions/household-care/?$ household-care.php [L]
+RewriteRule ^divisions/laundry-chemicals/?$ laundry-chemicals.php [L]
+RewriteRule ^divisions/garments/?$ garments.php [L]
+RewriteRule ^divisions/paints-plaster/?$ paints-plaster.php [L]
+RewriteRule ^divisions/paper-packaging/?$ paper-packaging.php [L]
+RewriteRule ^divisions/crop-care/?$ crop-care.php [L]
+RewriteRule ^divisions/other-activities/?$ other-activities.php [L]
+
+# Sustainability subroutes
+RewriteRule ^sustainability/?$ sustainability.php [L]
+RewriteRule ^sustainability/policy-guidelines/?$ policy-guidelines.php [L]
+RewriteRule ^policy-guidelines/?$ policy-guidelines.php [L]
+RewriteRule ^sustainability/goals/?$ goals.php [L]
+RewriteRule ^goals/?$ goals.php [L]
+RewriteRule ^sustainability/social-responsibility/?$ social-responsibility.php [L]
+RewriteRule ^social-responsibility/?$ social-responsibility.php [L]
+RewriteRule ^sustainability/compliance/?$ compliance.php [L]
+RewriteRule ^compliance/?$ compliance.php [L]
+RewriteRule ^sustainability/sustainability-report/?$ sustainability-report.php [L]
+RewriteRule ^sustainability/report/?$ sustainability-report.php [L]
+RewriteRule ^sustainability-report/?$ sustainability-report.php [L]
+
+# News & Media subroutes
+RewriteRule ^news-media/?$ news-media.php [L]
+RewriteRule ^news-media/news/?$ news.php [L]
+RewriteRule ^news-media/media-center/?$ media-center.php [L]
+RewriteRule ^news-media/research/?$ research.php [L]
+RewriteRule ^news-media/tutorials/?$ tutorials.php [L]
+RewriteRule ^news-media/videos/?$ videos.php [L]
+
+# General clean URLs (strip .php extension)
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.php [L]
