@@ -1,6 +1,6 @@
 # Electron Group Website (PHP)
 
-A clean, responsive clone of [https://electrongroup.com/](https://electrongroup.com/) built using **Vanilla PHP, modern Vanilla CSS, and JavaScript**.
+A clean, responsive clone of  https://raaglibr.github.io/Electron_group_website/  built using **Vanilla PHP, modern Vanilla CSS, and JavaScript**.
 
 ---
 
